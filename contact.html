@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Gaming Gear</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar md:navbar-expand container site-nav" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html">GAMING GEAR</a>
+
+    <button class="btn-icon navbar-toggler" type="button"
+      data-bs-toggle="drawer" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Open navigation menu">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+
+    <dialog class="drawer drawer-end" id="navbarNav"
+      tabindex="-1" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <span class="drawer-title" id="navbarNavLabel">Menu</span>
+        <button type="button" class="btn-close"
+          data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+      </div>
+
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detail.html">Details</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+
+    <div class="nav-actions">
+      <button type="button" id="themeBtn"
+        class="btn-solid theme-secondary theme-toggle"
+        aria-pressed="false">Dark mode</button>
+
+      <span class="saved-badge" role="status">
+        Saved: <span id="savedCount">0</span>
+      </span>
+    </div>
+  </nav>
+</header>
+
+<main class="container my-5" id="main-content">
+  <h1>Contact Gaming Gear</h1>
+
+  <p class="lead">
+    Ask a question about the gear in our catalogue.
+  </p>
+
+  <form id="contactForm" class="contact-form my-4">
+    <div class="row g-4">
+      <div class="col-12 md:col-6 form-field">
+        <label for="firstName" class="form-label">First name</label>
+        <input class="form-control" type="text"
+          id="firstName" name="firstName" required>
+      </div>
+
+      <div class="col-12 md:col-6 form-field">
+        <label for="lastName" class="form-label">Last name</label>
+        <input class="form-control" type="text"
+          id="lastName" name="lastName" required>
+      </div>
+
+      <div class="col-12 md:col-6 form-field">
+        <label for="email" class="form-label">Email</label>
+        <input class="form-control" type="email" id="email"
+          name="email" placeholder="name@example.com" required>
+      </div>
+
+      <div class="col-12 md:col-6 form-field">
+        <label for="topic" class="form-label">Topic</label>
+        <select class="form-control" id="topic" name="topic" required>
+          <option value="">Choose a topic</option>
+          <option value="keyboards">Keyboards</option>
+          <option value="mice">Mice</option>
+          <option value="headsets">Headsets</option>
+        </select>
+      </div>
+
+      <div class="col-12 form-field">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message"
+          name="message" rows="5" maxlength="500"
+          minlength="10" aria-describedby="charCount" required></textarea>
+
+        <p id="charCount" class="form-text"
+          role="status" aria-live="polite">0 / 500 characters</p>
+      </div>
+
+      <div class="col-12 form-field">
+        <input type="checkbox" class="check"
+          id="consent" name="consent" required>
+        <label for="consent">
+          I agree to be contacted about my inquiry.
+        </label>
+      </div>
+
+      <div class="col-12">
+        <button class="btn-solid theme-primary" type="submit">
+          Send
+        </button>
+      </div>
+    </div>
+  </form>
+
+  <p id="confirmation" class="d-none confirmation"
+    role="status" aria-live="polite">
+    Thank you! This is a demonstration form;
+    no message was sent to a server.
+  </p>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong class="brand">GAMING GEAR</strong>
+      <p>Curated gaming essentials for your setup.</p>
+    </div>
+    <p>© 2026 Gaming Gear · Teresa</p>
+  </div>
+</footer>
+
+</body>
+</html>

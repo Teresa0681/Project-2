@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Gaming Gear</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar md:navbar-expand container site-nav" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html">GAMING GEAR</a>
+
+    <button class="btn-icon navbar-toggler" type="button"
+      data-bs-toggle="drawer" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Open navigation menu">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+
+    <dialog class="drawer drawer-end" id="navbarNav"
+      tabindex="-1" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <span class="drawer-title" id="navbarNavLabel">Menu</span>
+        <button type="button" class="btn-close"
+          data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+      </div>
+
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="detail.html">Details</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+
+    <div class="nav-actions">
+      <button type="button" id="themeBtn"
+        class="btn-solid theme-secondary theme-toggle"
+        aria-pressed="false">Dark mode</button>
+
+      <span class="saved-badge" role="status">
+        Saved: <span id="savedCount">0</span>
+      </span>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+  <section class="container my-4" aria-labelledby="heroTitle">
+    <div class="hero row g-4">
+      <div class="col-12 md:col-8 hero-main">
+        <p class="hero-eyebrow">THE NEXT LEVEL STARTS HERE</p>
+        <h1 id="heroTitle">Upgrade Your<br>Gaming Setup</h1>
+        <p>Explore keyboards, mice, and headsets designed for play.</p>
+        <a href="#products" class="btn-solid theme-primary accent-button">
+          EXPLORE GEAR
+        </a>
+      </div>
+
+      <div class="col-12 md:col-4 hero-side" aria-hidden="true">
+        <p>GEAR THAT<br>PLAYS HARD</p>
+        <small>YOUR NEXT UPGRADE</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" id="products"
+    aria-labelledby="collectionTitle">
+    <h2 id="collectionTitle">Featured Collections</h2>
+    <p class="section-lead">
+      Choose your essentials. Save your favourites.
+    </p>
+
+    <!-- JavaScript creates all eight cards from data.js here. -->
+    <div class="row g-4" id="itemList"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong class="brand">GAMING GEAR</strong>
+      <p>Curated gaming essentials for your setup.</p>
+    </div>
+    <p>© 2026 Gaming Gear · Teresa</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+
+/* Colors and spacing match the Gaming Gear Figma style guide. */
+
+:root {
+  --gear-navy: #111827;
+  --gear-indigo: #6366f1;
+  --gear-purple: #8b5cf6;
+  --gear-teal: #2dd4bf;
+  --gear-background: #f3f4f6;
+  --gear-muted: #6b7280;
+  --gear-space: 24px;
+  --gear-radius: 12px;
+
+  --bs-primary-bg: var(--gear-indigo);
+  --bs-primary-fg: var(--gear-indigo);
+  --bs-primary-fg-emphasis: #4338ca;
+  --bs-primary-border: var(--gear-indigo);
+  --bs-primary-focus-ring: var(--gear-indigo);
+  --bs-primary-contrast: #ffffff;
+}
+
+.btn-solid.theme-primary {
+  --bs-theme-bg: var(--gear-indigo);
+  --bs-theme-border: var(--gear-indigo);
+  --bs-theme-contrast: #ffffff;
+}
+
+body {
+  background: var(--gear-background);
+  color: var(--gear-navy);
+}
+
+.site-header,
+.site-footer {
+  background: var(--gear-navy);
+  color: #ffffff;
+}
+
+.site-nav {
+  min-height: 88px;
+}
+
+.brand {
+  color: var(--gear-teal);
+  font-weight: 700;
+}
+
+.site-header .nav-link {
+  color: #ffffff;
+}
+
+.site-header .nav-link.active {
+  color: var(--gear-teal);
+  font-weight: 700;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.saved-badge {
+  background: var(--gear-teal);
+  color: var(--gear-navy);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hero {
+  background: var(--gear-indigo);
+  color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hero-main {
+  padding: 48px;
+}
+
+.hero-main h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+}
+
+.hero-eyebrow {
+  font-weight: 700;
+}
+
+.hero-side {
+  background: var(--gear-purple);
+  padding: 56px 32px;
+}
+
+.hero-side p {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.accent-button {
+  background: var(--gear-teal);
+  color: var(--gear-navy);
+  border-color: var(--gear-teal);
+}
+
+.section-lead {
+  color: var(--gear-muted);
+}
+
+.product-card {
+  background: #ffffff;
+  color: var(--gear-navy);
+  border: none;
+}
+
+.product-card img {
+  width: 100%;
+  height: 185px;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.product-card .card-body {
+  padding: 16px;
+}
+
+.product-category {
+  color: var(--gear-indigo);
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.product-description {
+  color: #525b68;
+}
+
+.card-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.card-actions a,
+.card-actions button {
+  min-width: 92px;
+  text-align: center;
+}
+
+.save-btn {
+  background: var(--gear-teal);
+  color: var(--gear-navy);
+  border-color: var(--gear-teal);
+}
+
+.save-btn.is-saved {
+  background: var(--gear-navy);
+  color: #ffffff;
+  border-color: var(--gear-navy);
+}
+
+.site-footer {
+  padding: 42px 0;
+  margin-top: 48px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--gear-space);
+  flex-wrap: wrap;
+}
+
+.site-footer p {
+  margin: 8px 0 0;
+  font-size: .9rem;
+}
+
+.detail-image {
+  width: 100%;
+  max-width: 540px;
+  height: 270px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: var(--gear-radius);
+  margin: 16px 0;
+}
+
+.info-panel {
+  background: #ffffff;
+  padding: var(--gear-space);
+  border-radius: var(--gear-radius);
+  color: var(--gear-navy);
+}
+
+.info-panel dt {
+  font-weight: 700;
+}
+
+.info-panel dd {
+  margin-bottom: 12px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.contact-form {
+  max-width: 800px;
+}
+
+.confirmation {
+  background: #ddf8ef;
+  color: #164e45;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+:where(a, button, input, textarea, select, summary):focus-visible {
+  outline: 3px solid var(--gear-teal);
+  outline-offset: 3px;
+}
+
+[data-bs-theme="dark"] body {
+  background: #131a2b;
+  color: #f8fafc;
+}
+
+[data-bs-theme="dark"] .product-card,
+[data-bs-theme="dark"] .info-panel {
+  background: #222d40;
+  color: #f8fafc;
+}
+
+[data-bs-theme="dark"] .product-description,
+[data-bs-theme="dark"] .section-lead {
+  color: #d2d9e4;
+}
+
+[data-bs-theme="dark"] .save-btn.is-saved {
+  background: #48597a;
+}
+
+[data-bs-theme="dark"] .hero {
+  color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .site-nav {
+    min-height: 76px;
+  }
+
+  .hero-main {
+    padding: 28px;
+  }
+
+  .hero-side {
+    display: none;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .nav-actions .theme-toggle {
+    padding: 8px;
+    font-size: .85rem;
+  }
+
+  .saved-badge {
+    padding: 8px;
+    font-size: .8rem;
+  }
+
+  .card-actions a,
+  .card-actions button {
+    min-width: 80px;
+  }
+}
