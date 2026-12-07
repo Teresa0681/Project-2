@@ -8,8 +8,10 @@
 
   <title>Home | Gaming Gear</title>
 
-  <!-- Bootstrap 6 and custom CSS -->
+  <!-- Bootstrap 6 CSS -->
   <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Project 2 CSS -->
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Bootstrap 6 JavaScript -->
@@ -18,8 +20,9 @@
 
 <body>
 
-  <!-- Header and navigation -->
+  <!-- Header -->
   <header class="site-header">
+
     <nav class="navbar md:navbar-expand container site-nav"
          aria-label="Main navigation">
 
@@ -27,7 +30,7 @@
         GAMING GEAR
       </a>
 
-      <!-- Mobile drawer button -->
+      <!-- Mobile navigation button -->
       <button
         class="btn-icon navbar-toggler"
         type="button"
@@ -37,17 +40,16 @@
         aria-expanded="false"
         aria-label="Open navigation menu">
 
-        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        <span class="navbar-toggler-icon"></span>
       </button>
 
-      <!-- Mobile navigation drawer -->
-      <dialog
-        class="drawer drawer-end"
-        id="navbarNav"
-        tabindex="-1"
-        aria-labelledby="navbarNavLabel">
+      <!-- Navigation drawer -->
+      <dialog class="drawer drawer-end"
+              id="navbarNav"
+              aria-labelledby="navbarNavLabel">
 
         <div class="drawer-header">
+
           <span class="drawer-title" id="navbarNavLabel">
             Menu
           </span>
@@ -58,15 +60,17 @@
             data-bs-dismiss="drawer"
             aria-label="Close navigation">
           </button>
+
         </div>
 
         <div class="drawer-body">
+
           <ul class="navbar-nav">
 
             <li class="nav-item">
               <a class="nav-link active"
-                 aria-current="page"
-                 href="index.html">
+                 href="index.html"
+                 aria-current="page">
                 Home
               </a>
             </li>
@@ -84,10 +88,11 @@
             </li>
 
           </ul>
+
         </div>
       </dialog>
 
-      <!-- Dark mode and saved counter -->
+      <!-- Theme and saved products -->
       <div class="nav-actions">
 
         <button
@@ -98,7 +103,7 @@
           Dark mode
         </button>
 
-        <span class="saved-badge" role="status">
+        <span class="saved-badge">
           Saved: <span id="savedCount">0</span>
         </span>
 
@@ -108,11 +113,10 @@
   </header>
 
   <!-- Main content -->
-  <main id="main-content">
+  <main>
 
     <!-- Hero section -->
-    <section class="container my-4"
-             aria-labelledby="heroTitle">
+    <section class="container my-4">
 
       <div class="hero row g-4">
 
@@ -122,7 +126,7 @@
             THE NEXT LEVEL STARTS HERE
           </p>
 
-          <h1 id="heroTitle">
+          <h1>
             Upgrade Your<br>
             Gaming Setup
           </h1>
@@ -139,36 +143,33 @@
 
         </div>
 
-        <div class="col-12 md:col-4 hero-side"
-             aria-hidden="true">
+        <div class="col-12 md:col-4 hero-side">
 
           <p>
             GEAR THAT<br>
             PLAYS HARD
           </p>
 
-          <small>YOUR NEXT UPGRADE</small>
+          <small>
+            YOUR NEXT UPGRADE
+          </small>
 
         </div>
 
       </div>
+
     </section>
 
-    <!-- Product catalogue -->
-    <section
-      class="container my-5"
-      id="products"
-      aria-labelledby="collectionTitle">
+    <!-- Featured products -->
+    <section class="container my-5" id="products">
 
-      <h2 id="collectionTitle">
-        Featured Collections
-      </h2>
+      <h2>Featured Collections</h2>
 
       <p class="section-lead">
         Choose your essentials. Save your favourites.
       </p>
 
-      <!-- Cards are generated from js/data.js -->
+      <!-- JavaScript generates 8 product cards here -->
       <div class="row g-4" id="itemList"></div>
 
     </section>
@@ -181,20 +182,26 @@
     <div class="container footer-inner">
 
       <div>
-        <strong class="brand">GAMING GEAR</strong>
+
+        <strong class="brand">
+          GAMING GEAR
+        </strong>
 
         <p>
           Curated gaming essentials for your setup.
         </p>
+
       </div>
 
-      <p>© 2026 Gaming Gear · Teresa</p>
+      <p>
+        © 2026 Gaming Gear · Teresa
+      </p>
 
     </div>
 
   </footer>
 
-  <!-- Project JavaScript: load data before main.js -->
+  <!-- Product data must load before main.js -->
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 
