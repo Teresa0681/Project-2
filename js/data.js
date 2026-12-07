@@ -1,6 +1,4 @@
-
 // Gaming Gear product data
-
 const items = [
   {
     id: 1,

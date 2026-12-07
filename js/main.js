@@ -1,6 +1,4 @@
-
 const themeBtn = document.querySelector("#themeBtn");
-
 if (themeBtn) {
   themeBtn.addEventListener("click", () => {
     const root = document.documentElement;
