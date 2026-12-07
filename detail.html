@@ -1,168 +1,475 @@
 
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Details | Gaming Gear</title>
+
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/main.js" defer></script>
 </head>
+
 <body>
 
-<header class="site-header">
-  <nav class="navbar md:navbar-expand container site-nav" aria-label="Main navigation">
-    <a class="navbar-brand brand" href="index.html">GAMING GEAR</a>
+  <header class="site-header">
 
-    <button class="btn-icon navbar-toggler" type="button"
-      data-bs-toggle="drawer" data-bs-target="#navbarNav"
-      aria-controls="navbarNav" aria-expanded="false"
-      aria-label="Open navigation menu">
-      <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
+    <nav class="navbar md:navbar-expand container site-nav"
+         aria-label="Main navigation">
 
-    <dialog class="drawer drawer-end" id="navbarNav"
-      tabindex="-1" aria-labelledby="navbarNavLabel">
-      <div class="drawer-header">
-        <span class="drawer-title" id="navbarNavLabel">Menu</span>
-        <button type="button" class="btn-close"
-          data-bs-dismiss="drawer" aria-label="Close navigation"></button>
-      </div>
+      <a class="navbar-brand brand" href="index.html">
+        GAMING GEAR
+      </a>
 
-      <div class="drawer-body">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="detail.html">Details</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </dialog>
+      <button
+        class="btn-icon navbar-toggler"
+        type="button"
+        data-bs-toggle="drawer"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Open navigation menu">
 
-    <div class="nav-actions">
-      <button type="button" id="themeBtn"
-        class="btn-solid theme-secondary theme-toggle"
-        aria-pressed="false">Dark mode</button>
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-      <span class="saved-badge" role="status">
-        Saved: <span id="savedCount">0</span>
-      </span>
-    </div>
-  </nav>
-</header>
+      <dialog
+        class="drawer drawer-end"
+        id="navbarNav"
+        aria-labelledby="navbarNavLabel">
 
-<main class="container my-5" id="main-content">
-  <h1>Gaming Gear Details</h1>
-  <p class="lead">
-    Learn about the keyboards, mice and headsets in our collection.
-  </p>
+        <div class="drawer-header">
 
-  <div class="row g-4 my-4">
-    <section class="col-12 md:col-8" aria-labelledby="overviewTitle">
-      <h2 id="overviewTitle">Overview</h2>
+          <span class="drawer-title" id="navbarNavLabel">
+            Menu
+          </span>
 
-      <img class="detail-image"
-        src="images/wooting-60he.jpg"
-        alt="Wooting 60HE+ mechanical keyboard with RGB keys">
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="drawer"
+            aria-label="Close navigation">
+          </button>
 
-      <h3>Featured: Wooting 60HE+</h3>
-
-      <p>
-        The Wooting 60HE+ is a compact gaming keyboard.
-        Its small layout leaves extra desk space for mouse movement.
-      </p>
-
-      <p id="extraText" class="d-none">
-        This catalogue also features wireless gaming mice and
-        over-ear headsets. Compare the categories and choose
-        the equipment that fits your gaming setup.
-      </p>
-
-      <button type="button" class="btn-solid theme-primary"
-        id="readMoreBtn" aria-expanded="false"
-        aria-controls="extraText">Read more</button>
-
-      <h2 class="mt-5">Frequently Asked Questions</h2>
-
-      <div class="accordion">
-        <details class="accordion-item">
-          <summary class="accordion-header">
-            Which category should I explore first?
-          </summary>
-          <div class="accordion-body">
-            Start with a keyboard, mouse or headset depending
-            on the equipment you use most.
-          </div>
-        </details>
-
-        <details class="accordion-item">
-          <summary class="accordion-header">Can I save an item?</summary>
-          <div class="accordion-body">
-            Use the Save button on the homepage cards to
-            update the saved counter.
-          </div>
-        </details>
-
-        <details class="accordion-item">
-          <summary class="accordion-header">
-            How can I ask a question?
-          </summary>
-          <div class="accordion-body">
-            Open the Contact page to send a sample inquiry.
-          </div>
-        </details>
-      </div>
-
-      <h2 class="mt-5">Key Points</h2>
-      <p>
-        Compare comfort, layout and practical features
-        rather than relying only on appearance.
-      </p>
-    </section>
-
-    <aside class="col-12 md:col-4" aria-label="Gear information">
-      <div class="info-panel">
-        <h2>Collection Info</h2>
-
-        <dl>
-          <dt>Theme</dt>
-          <dd>Gaming Gear Catalogue</dd>
-
-          <dt>Categories</dt>
-          <dd>Keyboards, Mice, Headsets</dd>
-
-          <dt>Products</dt>
-          <dd>8 items</dd>
-        </dl>
-
-        <h3>Category Guide</h3>
-
-        <div class="category-grid">
-          <span>Keyboards</span><span>3 items</span>
-          <span>Mice</span><span>3 items</span>
-          <span>Headsets</span><span>2 items</span>
         </div>
-      </div>
-    </aside>
-  </div>
-</main>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div>
-      <strong class="brand">GAMING GEAR</strong>
-      <p>Curated gaming essentials for your setup.</p>
+        <div class="drawer-body">
+
+          <ul class="navbar-nav">
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                Home
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                href="detail.html"
+                aria-current="page">
+                Details
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">
+                Contact
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+      </dialog>
+
+      <div class="nav-actions">
+
+        <button
+          type="button"
+          id="themeBtn"
+          class="btn-solid theme-secondary theme-toggle"
+          aria-pressed="false">
+          Dark mode
+        </button>
+
+        <span class="saved-badge">
+          Saved: <span id="savedCount">0</span>
+        </span>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <main class="container my-5">
+
+    <h1>Gaming Gear Details</h1>
+
+    <p class="lead">
+      Explore the keyboards, mice and headsets
+      in our collection.
+    </p>
+
+    <div class="row g-4 my-4">
+
+      <section class="col-12 md:col-8">
+
+        <h2>Product Overview</h2>
+
+        <article id="product-1" class="info-panel my-4">
+
+          <h3>Wooting 60HE+</h3>
+
+          <img
+            class="detail-image"
+            src="images/wooting-60he.jpg"
+            alt="Wooting 60HE+ gaming keyboard">
+
+          <p><strong>Category:</strong> Keyboards</p>
+
+          <p><strong>Type:</strong> Compact keyboard</p>
+
+          <p><strong>Feature:</strong> Magnetic switches</p>
+
+          <p>
+            The Wooting 60HE+ is a compact gaming keyboard.
+            Its small layout leaves extra desk space
+            for mouse movement.
+          </p>
+
+        </article>
+
+        <article id="product-2" class="info-panel my-4">
+
+          <h3>Razer Huntsman V3 Pro</h3>
+
+          <img
+            class="detail-image"
+            src="images/razer-huntsman-v3-pro.jpg"
+            alt="Razer Huntsman V3 Pro gaming keyboard">
+
+          <p><strong>Category:</strong> Keyboards</p>
+
+          <p><strong>Type:</strong> Full-size keyboard</p>
+
+          <p><strong>Feature:</strong> Optical switches</p>
+
+          <p>
+            The Razer Huntsman V3 Pro is designed
+            for competitive gaming.
+            It combines optical switches
+            with a full-size layout.
+          </p>
+
+        </article>
+
+        <article id="product-3" class="info-panel my-4">
+
+          <h3>SteelSeries Apex Pro</h3>
+
+          <img
+            class="detail-image"
+            src="images/steelseries-apex-pro.jpg"
+            alt="SteelSeries Apex Pro gaming keyboard">
+
+          <p><strong>Category:</strong> Keyboards</p>
+
+          <p><strong>Type:</strong> Gaming keyboard</p>
+
+          <p><strong>Feature:</strong> Adjustable actuation</p>
+
+          <p>
+            The SteelSeries Apex Pro features
+            adjustable key actuation.
+            Players can customize their keyboard
+            for different games and preferences.
+          </p>
+
+        </article>
+
+        <article id="product-4" class="info-panel my-4">
+
+          <h3>Razer Viper V3 Pro</h3>
+
+          <img
+            class="detail-image"
+            src="images/razer-viper-v3-pro.jpg"
+            alt="Razer Viper V3 Pro gaming mouse">
+
+          <p><strong>Category:</strong> Mice</p>
+
+          <p><strong>Type:</strong> Wireless mouse</p>
+
+          <p><strong>Feature:</strong> Lightweight design</p>
+
+          <p>
+            The Razer Viper V3 Pro is a
+            lightweight wireless gaming mouse.
+            It is designed for quick movements
+            during competitive play.
+          </p>
+
+        </article>
+
+        <article id="product-5" class="info-panel my-4">
+
+          <h3>Logitech Superlight 2</h3>
+
+          <img
+            class="detail-image"
+            src="images/logitech-superlight-2.jpg"
+            alt="Logitech Superlight 2 gaming mouse">
+
+          <p><strong>Category:</strong> Mice</p>
+
+          <p><strong>Type:</strong> Wireless mouse</p>
+
+          <p><strong>Feature:</strong> Precision sensor</p>
+
+          <p>
+            The Logitech Superlight 2 offers
+            precise tracking and wireless performance.
+            Its lightweight design supports
+            comfortable gaming sessions.
+          </p>
+
+        </article>
+
+        <article id="product-6" class="info-panel my-4">
+
+          <h3>DeathAdder V3 Pro</h3>
+
+          <img
+            class="detail-image"
+            src="images/deathadder-v3-pro.jpg"
+            alt="DeathAdder V3 Pro gaming mouse">
+
+          <p><strong>Category:</strong> Mice</p>
+
+          <p><strong>Type:</strong> Wireless mouse</p>
+
+          <p><strong>Feature:</strong> Ergonomic design</p>
+
+          <p>
+            The DeathAdder V3 Pro features
+            an ergonomic mouse shape.
+            Its design supports comfortable
+            hand positioning while gaming.
+          </p>
+
+        </article>
+
+        <article id="product-7" class="info-panel my-4">
+
+          <h3>HyperX Cloud III</h3>
+
+          <img
+            class="detail-image"
+            src="images/hyperx-cloud-iii.jpg"
+            alt="HyperX Cloud III gaming headset">
+
+          <p><strong>Category:</strong> Headsets</p>
+
+          <p><strong>Type:</strong> Gaming headset</p>
+
+          <p><strong>Feature:</strong> Microphone</p>
+
+          <p>
+            The HyperX Cloud III provides
+            comfortable gaming audio.
+            Its microphone allows players
+            to communicate during games.
+          </p>
+
+        </article>
+
+        <article id="product-8" class="info-panel my-4">
+
+          <h3>Arctis Nova Pro</h3>
+
+          <img
+            class="detail-image"
+            src="images/arctis-nova-pro.jpg"
+            alt="Arctis Nova Pro gaming headset">
+
+          <p><strong>Category:</strong> Headsets</p>
+
+          <p><strong>Type:</strong> Gaming headset</p>
+
+          <p><strong>Feature:</strong> Microphone</p>
+
+          <p>
+            The Arctis Nova Pro is a
+            premium gaming headset.
+            It is designed for game audio
+            and clear voice communication.
+          </p>
+
+        </article>
+
+        <h2 class="mt-5">
+          More About Gaming Gear
+        </h2>
+
+        <p>
+          Keyboards, mice and headsets
+          are important parts of a gaming setup.
+        </p>
+
+        <p id="extraText" class="d-none">
+          When choosing gaming accessories,
+          consider comfort, layout and performance.
+          Different products offer different features
+          for different types of players.
+        </p>
+
+        <button
+          type="button"
+          id="readMoreBtn"
+          class="btn-solid theme-primary"
+          aria-expanded="false"
+          aria-controls="extraText">
+          Read more
+        </button>
+
+        <h2 class="mt-5">
+          Frequently Asked Questions
+        </h2>
+
+        <div class="accordion">
+
+          <details class="accordion-item">
+
+            <summary class="accordion-header">
+              Which category should I explore first?
+            </summary>
+
+            <div class="accordion-body">
+              Start with the equipment you use most.
+              You can choose a keyboard,
+              mouse or headset.
+            </div>
+
+          </details>
+
+          <details class="accordion-item">
+
+            <summary class="accordion-header">
+              Can I save an item?
+            </summary>
+
+            <div class="accordion-body">
+              Yes. Click the Save button
+              on a product card on the homepage.
+            </div>
+
+          </details>
+
+          <details class="accordion-item">
+
+            <summary class="accordion-header">
+              How can I ask a question?
+            </summary>
+
+            <div class="accordion-body">
+              Visit the Contact page
+              and complete the inquiry form.
+            </div>
+
+          </details>
+
+        </div>
+
+        <h2 class="mt-5">Key Points</h2>
+
+        <p>
+          Compare layout, comfort and useful features
+          before choosing your gaming gear.
+        </p>
+
+      </section>
+
+      <aside class="col-12 md:col-4">
+
+        <div class="info-panel">
+
+          <h2>Collection Info</h2>
+
+          <dl>
+
+            <dt>Theme</dt>
+            <dd>Gaming Gear Catalogue</dd>
+
+            <dt>Categories</dt>
+            <dd>Keyboards, Mice, Headsets</dd>
+
+            <dt>Products</dt>
+            <dd>8 items</dd>
+
+          </dl>
+
+          <h3>Category Guide</h3>
+
+          <div class="category-grid">
+
+            <span>Keyboards</span>
+            <span>3 items</span>
+
+            <span>Mice</span>
+            <span>3 items</span>
+
+            <span>Headsets</span>
+            <span>2 items</span>
+
+          </div>
+
+          <p class="my-4">
+
+            <a
+              href="index.html#products"
+              class="btn-solid theme-primary details-btn">
+              Back to Products
+            </a>
+
+          </p>
+
+        </div>
+
+      </aside>
+
     </div>
-    <p>© 2026 Gaming Gear · Teresa</p>
-  </div>
-</footer>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container footer-inner">
+
+      <div>
+
+        <strong class="brand">
+          GAMING GEAR
+        </strong>
+
+        <p>
+          Curated gaming essentials for your setup.
+        </p>
+
+      </div>
+
+      <p>© 2026 Gaming Gear · Teresa</p>
+
+    </div>
+
+  </footer>
+
+  <script src="js/main.js"></script>
 
 </body>
 </html>
