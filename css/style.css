@@ -335,6 +335,7 @@ body {
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
+  width: 100%;
   border-radius: 8px;
 }
 
@@ -426,52 +427,165 @@ summary:focus {
 @media (max-width: 767px) {
   .site-header .site-nav {
     min-height: 76px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding-top: 14px;
+    padding-bottom: 14px;
   }
 
   .site-header .navbar-brand {
     font-size: 16px;
+    letter-spacing: 0;
+  }
+
+  .navbar-toggler {
+    margin-left: auto;
+  }
+
+  .nav-actions {
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .theme-toggle {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .saved-badge {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .hero {
+    border-radius: 14px;
   }
 
   .hero-main {
-    padding: 28px;
+    padding: 28px 22px;
   }
 
   .hero-main h1 {
     font-size: 32px;
+    line-height: 1.25;
+    margin: 18px 0;
+  }
+
+  .hero-main p {
+    font-size: 14px;
+  }
+
+  .hero-eyebrow {
+    font-size: 12px;
   }
 
   .hero-side {
     display: none;
   }
 
-  .nav-actions {
-    gap: 6px;
-  }
-
-  .theme-toggle {
-    padding: 8px;
-    font-size: 13px;
-  }
-
-  .saved-badge {
-    padding: 8px;
-    font-size: 13px;
-  }
-
-  .product-card img {
-    height: 190px;
-  }
-
-  .product-card .card-body {
-    padding: 16px;
+  .btn-solid.theme-primary.accent-button {
+    padding: 12px 16px;
+    font-size: 14px;
   }
 
   #products h2 {
     font-size: 27px;
   }
 
+  .section-lead {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .product-card {
+    border-radius: 12px;
+  }
+
+  .product-card img {
+    height: 210px;
+    padding: 18px;
+  }
+
+  .product-card .card-body {
+    padding: 18px;
+  }
+
+  .product-card .card-title {
+    font-size: 19px;
+  }
+
+  .product-description {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .card-actions {
+    gap: 12px;
+  }
+
+  .card-actions a,
+  .card-actions button {
+    flex: 1;
+    padding: 12px 10px;
+  }
+
+  main h1 {
+    font-size: 32px;
+  }
+
+  main h2 {
+    font-size: 25px;
+  }
+
+  .info-panel {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .info-panel h3 {
+    font-size: 21px;
+  }
+
+  .detail-image {
+    height: 210px;
+    padding: 12px;
+  }
+
+  .category-grid {
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 16px;
+  }
+
+  .contact-form textarea {
+    min-height: 150px;
+  }
+
+  .site-footer {
+    padding: 28px 0;
+    margin-top: 32px;
+  }
+
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
+    gap: 16px;
+  }
+
+  .footer-inner p {
+    font-size: 13px;
   }
 }
