@@ -1,7 +1,4 @@
 
-// Gaming Gear Project 2 JavaScript
-
-// Change between light mode and dark mode.
 const themeBtn = document.querySelector("#themeBtn");
 
 if (themeBtn) {
@@ -49,7 +46,7 @@ function cardHTML(item) {
           <div class="card-actions">
 
             <a
-              href="detail.html"
+              href="detail.html#product-${item.id}"
               class="btn-solid theme-primary details-btn">
               Details
             </a>
@@ -70,7 +67,6 @@ function cardHTML(item) {
   `;
 }
 
-// Display all products.
 const itemList = document.querySelector("#itemList");
 const savedCount = document.querySelector("#savedCount");
 
@@ -79,7 +75,6 @@ let saved = 0;
 if (itemList) {
   itemList.innerHTML = items.map(cardHTML).join("");
 
-  // Save or unsave a product.
   itemList.addEventListener("click", event => {
     const button = event.target.closest(".save-btn");
 
@@ -105,7 +100,6 @@ if (itemList) {
   });
 }
 
-// Show or hide extra information on the detail page.
 const readMoreBtn = document.querySelector("#readMoreBtn");
 const extraText = document.querySelector("#extraText");
 
@@ -123,7 +117,6 @@ if (readMoreBtn && extraText) {
   });
 }
 
-// Count characters in the contact form.
 const message = document.querySelector("#message");
 const charCount = document.querySelector("#charCount");
 
@@ -134,7 +127,6 @@ if (message && charCount) {
   });
 }
 
-// Show confirmation after a valid form submission.
 const contactForm = document.querySelector("#contactForm");
 const confirmation = document.querySelector("#confirmation");
 
@@ -143,7 +135,6 @@ if (contactForm && confirmation) {
     event.preventDefault();
 
     confirmation.classList.remove("d-none");
-
     contactForm.reset();
 
     if (charCount) {

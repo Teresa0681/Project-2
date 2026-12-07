@@ -111,6 +111,8 @@ body {
   border-radius: 20px;
   overflow: hidden;
   margin: 0;
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
 }
 
 .hero-main {
